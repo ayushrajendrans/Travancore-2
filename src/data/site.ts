@@ -32,9 +32,10 @@ export const contact = {
   email: "gulfupvc.india@gmail.com",
   website: "travancoreupvc.com",
   gstin: "33BAQPA4598A1ZU",
-  addressLines: ["10/7/2, Tenkasi Main Road", "Elathur, Achampudur", "Tamil Nadu - 627803"],
-  mapQuery:
-    "Gulf uPVC & Allied Industries, 10/7/2 Tenkasi Main Road, Elathur, Achampudur, Tamil Nadu 627803",
+  locationName: "Travancore uPVC Doors & Windows",
+  addressLines: ["1177/17, One Way Road", "Pathanapuram", "Kollam", "Kerala 689 695"],
+  mapEmbedUrl: "https://www.google.com/maps?cid=8006888315371216914&output=embed",
+  mapShareUrl: "https://share.google/StrURd5EebdR51qkV",
 };
 
 export const whatsappUrl = `https://wa.me/${contact.whatsapp.replace("+", "")}?text=${encodeURIComponent(
@@ -168,5 +169,5 @@ export const contactHighlights = [
   { label: "WhatsApp", value: "Chat on WhatsApp", icon: MessageCircle, href: whatsappUrl },
   { label: "Email", value: contact.email, icon: Mail, href: `mailto:${contact.email}` },
   { label: "Website", value: contact.website, icon: Globe2, href: "https://travancoreupvc.com" },
-  { label: "Visit", value: "Elathur, Tenkasi, Tamil Nadu", icon: MapPin, href: "#location" },
+  { label: "Visit", value: "Pathanapuram, Kollam, Kerala", icon: MapPin, href: "#location" },
 ];

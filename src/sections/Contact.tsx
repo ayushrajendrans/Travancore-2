@@ -124,15 +124,23 @@ export function Contact() {
         <div className="mx-auto grid max-w-7xl gap-8 lg:grid-cols-2">
           <div>
             <p className="text-sm font-bold uppercase tracking-[0.24em] text-gold">Location</p>
-            <h3 className="mt-3 font-display text-4xl text-bone">{contact.company}</h3>
+            <h3 className="mt-3 font-display text-4xl text-bone">{contact.locationName}</h3>
             <p className="mt-4 leading-8 text-mist">{contact.addressLines.join(", ")}</p>
             <p className="mt-3 text-mist">GSTIN: {contact.gstin}</p>
             <p className="mt-3 text-mist">Email: {contact.email}</p>
+            <a
+              href={contact.mapShareUrl}
+              target="_blank"
+              rel="noopener noreferrer"
+              className="mt-5 inline-block text-sm font-semibold text-gold underline underline-offset-4 hover:text-gold-light"
+            >
+              Open Google listing
+            </a>
           </div>
           <div className="premium-panel min-h-[300px] overflow-hidden border border-gold/25">
             <iframe
-              title="Gulf uPVC & Allied Industries location"
-              src={`https://www.google.com/maps?q=${encodeURIComponent(contact.mapQuery)}&output=embed`}
+              title={contact.locationName + " map"}
+              src={contact.mapEmbedUrl}
               className="h-full min-h-[300px] w-full border-0 grayscale-[20%]"
               loading="lazy"
               allowFullScreen
