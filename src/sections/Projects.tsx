@@ -12,19 +12,19 @@ export function Projects() {
         <SectionHeading
           eyebrow="Selected projects"
           title="Product and application gallery"
-          copy="Representative imagery for residential, commercial, office, facade, sliding and cladding applications. Actual Gulf uPVC project photos can replace these slots as they are supplied."
+          copy="Explore representative applications for windows, doors, glass and cladding in homes, offices and commercial spaces."
         />
         <div className="mt-14 grid auto-rows-[260px] gap-5 md:grid-cols-3">
           {projectImages.map((project, index) => (
             <button
               key={project.title}
               onClick={() => setActive(project)}
-              className={`group relative overflow-hidden border border-gold/20 text-left ${index === 0 || index === 3 ? "md:row-span-2" : ""}`}
+              className={`group relative overflow-hidden border border-accent/20 text-left ${index === 0 || index === 3 ? "md:row-span-2" : ""}`}
             >
               <img src={project.image} alt={project.title} className="h-full w-full object-cover transition duration-700 group-hover:scale-105" />
               <div className="absolute inset-0 bg-gradient-to-t from-black via-black/25 to-transparent opacity-85" />
               <div className="absolute inset-x-0 bottom-0 p-6">
-                <p className="text-sm font-bold uppercase tracking-[0.22em] text-gold">{project.category}</p>
+                <p className="text-sm font-bold uppercase tracking-[0.22em] text-accent">{project.category}</p>
                 <h3 className="mt-2 font-display text-3xl text-bone">{project.title}</h3>
               </div>
             </button>
@@ -35,7 +35,7 @@ export function Projects() {
         <Modal title={active.title} onClose={() => setActive(null)}>
           <img src={active.image} alt={active.title} className="max-h-[76vh] w-full object-cover" />
           <div className="p-6">
-            <p className="text-sm font-bold uppercase tracking-[0.22em] text-gold">{active.category}</p>
+            <p className="text-sm font-bold uppercase tracking-[0.22em] text-accent">{active.category}</p>
             <h3 className="mt-2 font-display text-4xl text-bone">{active.title}</h3>
           </div>
         </Modal>

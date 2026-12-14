@@ -7,16 +7,16 @@ export function WhyUs() {
       <div className="mx-auto max-w-7xl">
         <div className="grid gap-12 lg:grid-cols-[0.85fr_1.15fr]">
           <SectionHeading
-            eyebrow="Why Gulf uPVC"
+            eyebrow="Why Travancore UPVC"
             title="Built for comfort. Designed for performance."
             copy="Modern architectural systems should make everyday spaces quieter, easier to maintain and more visually refined."
           />
-          <div className="grid gap-px overflow-hidden border border-gold/25 bg-gold/25 sm:grid-cols-2">
+          <div className="grid gap-px overflow-hidden border border-accent/25 bg-accent/25 sm:grid-cols-2">
             {performanceBenefits.map(({ title, copy, icon: Icon }, index) => (
               <div key={title} className="premium-panel p-6">
                 <div className="flex items-center gap-4">
-                  <span className="font-display text-3xl text-gold">{String(index + 1).padStart(2, "0")}</span>
-                  <Icon className="text-gold" />
+                  <span className="font-display text-3xl text-accent">{String(index + 1).padStart(2, "0")}</span>
+                  <Icon className="text-accent" />
                 </div>
                 <h3 className="mt-5 text-xl font-bold text-bone">{title}</h3>
                 <p className="mt-3 text-sm leading-7 text-mist">{copy}</p>

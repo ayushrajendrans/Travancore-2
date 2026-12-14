@@ -6,7 +6,7 @@ export function Logo({ compact = false }: { compact?: boolean }) {
     <a href="#home" className={`block shrink-0 ${size}`} aria-label="Home">
       <img
         src={src}
-        alt="Travancore uPVC and aluminium windows, doors, and frames"
+        alt="Travancore UPVC and aluminium windows, doors, and frames"
         width={2170}
         height={725}
         className="h-full w-full object-contain object-left"

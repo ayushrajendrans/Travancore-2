@@ -37,11 +37,11 @@ function CountUp({ value, suffix }: { value: number; suffix: string }) {
 export function StatsTestimonials() {
   return (
     <section id="testimonials" className="surface-glass">
-      <div className="border-y border-gold/20 bg-[#0b0d0f]/80 px-4 py-16 backdrop-blur-sm sm:px-6 lg:px-8">
-        <div className="mx-auto grid max-w-7xl gap-px overflow-hidden border border-gold/25 bg-gold/25 md:grid-cols-3">
+      <div className="border-y border-accent/20 bg-ink/80 px-4 py-16 backdrop-blur-sm sm:px-6 lg:px-8">
+        <div className="mx-auto grid max-w-7xl gap-px overflow-hidden border border-accent/25 bg-accent/25 md:grid-cols-3">
           {stats.map((stat) => (
             <div key={stat.label} className="premium-panel p-8 text-center">
-              <p className="font-display text-6xl text-gold">
+              <p className="font-display text-6xl text-accent">
                 <CountUp value={stat.value} suffix={stat.suffix} />
               </p>
               <p className="mt-2 text-sm font-bold uppercase tracking-[0.24em] text-bone/75">{stat.label}</p>
@@ -54,10 +54,10 @@ export function StatsTestimonials() {
           <SectionHeading align="center" eyebrow="Testimonials" title="Finished with care." copy="What homeowners and commercial clients value about our products, installation coordination and finishing." />
           <div className="mt-14 grid gap-5 md:grid-cols-3">
             {testimonials.map((item) => (
-              <blockquote key={item.name} className="premium-panel border border-gold/25 p-7">
-                <p className="font-display text-5xl text-gold">“</p>
+              <blockquote key={item.name} className="premium-panel border border-accent/25 p-7">
+                <p className="font-display text-5xl text-accent">“</p>
                 <p className="text-base leading-8 text-bone/85">{item.quote}</p>
-                <footer className="mt-7 text-sm font-bold uppercase tracking-[0.2em] text-gold">{item.name}</footer>
+                <footer className="mt-7 text-sm font-bold uppercase tracking-[0.2em] text-accent">{item.name}</footer>
               </blockquote>
             ))}
           </div>

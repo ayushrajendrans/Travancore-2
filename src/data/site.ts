@@ -25,21 +25,21 @@ import upvcCasementWindow from "../assets/upvc-casement-window.png";
 import upvcSlidingSystem from "../assets/upvc-sliding-system.png";
 
 export const contact = {
-  company: "Gulf uPVC & Allied Industries",
+  company: "Travancore UPVC",
   phone: "+917558802222",
   displayPhone: "+91 75588 02222",
   whatsapp: "+917558802222",
   email: "gulfupvc.india@gmail.com",
   website: "travancoreupvc.com",
   gstin: "33BAQPA4598A1ZU",
-  locationName: "Travancore uPVC Doors & Windows",
+  locationName: "Travancore UPVC Doors & Windows",
   addressLines: ["1177/17, One Way Road", "Pathanapuram", "Kollam", "Kerala 689 695"],
   mapEmbedUrl: "https://www.google.com/maps?cid=8006888315371216914&output=embed",
   mapShareUrl: "https://share.google/StrURd5EebdR51qkV",
 };
 
 export const whatsappUrl = `https://wa.me/${contact.whatsapp.replace("+", "")}?text=${encodeURIComponent(
-  "Hello GULF uPVC, I would like to enquire about your architectural solutions.",
+  `${contact.company}. I would like to enquire about your architectural solution.`,
 )}`;
 
 export const navItems = [
@@ -167,7 +167,7 @@ export const testimonials = [
 export const contactHighlights = [
   { label: "Call", value: contact.displayPhone, icon: Phone, href: `tel:${contact.phone}` },
   { label: "WhatsApp", value: "Chat on WhatsApp", icon: MessageCircle, href: whatsappUrl },
-  { label: "Email", value: contact.email, icon: Mail, href: `mailto:${contact.email}` },
+  { label: "Email", value: "Send an email", icon: Mail, href: `mailto:${contact.email}` },
   { label: "Website", value: contact.website, icon: Globe2, href: "https://travancoreupvc.com" },
   { label: "Visit", value: "Pathanapuram, Kollam, Kerala", icon: MapPin, href: "#location" },
 ];

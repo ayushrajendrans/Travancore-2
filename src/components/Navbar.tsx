@@ -19,21 +19,21 @@ export function Navbar() {
   return (
     <header
       className={`fixed inset-x-0 top-0 z-50 transition-all duration-300 ${
-        scrolled ? "border-b border-gold/20 bg-ink/88 py-3 shadow-premium backdrop-blur-xl" : "py-5"
+        scrolled ? "border-b border-accent/20 bg-ink/[0.88] py-3 shadow-premium backdrop-blur-xl" : "py-5"
       }`}
     >
       <div className="mx-auto flex w-full max-w-7xl items-center justify-between px-4 sm:px-6 lg:px-8">
         <Logo />
         <nav className="hidden items-center gap-7 lg:flex" aria-label="Primary navigation">
           {navItems.map(([label, id]) => (
-            <a key={id} href={`#${id}`} className="text-sm font-semibold uppercase tracking-[0.16em] text-bone/80 transition hover:text-gold">
+            <a key={id} href={`#${id}`} className="text-sm font-semibold uppercase tracking-[0.16em] text-bone/80 transition hover:text-accent">
               {label}
             </a>
           ))}
         </nav>
         <a
           href={`tel:${contact.phone}`}
-          className="hidden items-center gap-2 rounded-sm border border-gold/60 px-5 py-3 text-sm font-bold uppercase tracking-[0.18em] text-gold transition hover:bg-gold hover:text-black lg:flex"
+          className="hidden items-center gap-2 rounded-sm border border-accent/60 px-5 py-3 text-sm font-bold uppercase tracking-[0.18em] text-accent transition hover:bg-accent hover:text-black lg:flex"
         >
           <Phone size={16} />
           Call Now
@@ -48,7 +48,7 @@ export function Navbar() {
       </div>
       {isOpen && (
         <div className="fixed inset-0 z-50 bg-ink/95 backdrop-blur-xl lg:hidden">
-          <div className="flex items-center justify-between border-b border-gold/20 p-4">
+          <div className="flex items-center justify-between border-b border-accent/20 p-4">
             <Logo />
             <button className="grid h-11 w-11 place-items-center rounded-sm border border-bone/20 text-bone" aria-label="Close menu" onClick={close}>
               <X />
@@ -60,7 +60,7 @@ export function Navbar() {
                 {label}
               </a>
             ))}
-            <a href={`tel:${contact.phone}`} className="mt-8 inline-flex items-center justify-center gap-2 rounded-sm bg-gold px-5 py-4 font-bold uppercase tracking-[0.18em] text-black">
+            <a href={`tel:${contact.phone}`} className="mt-8 inline-flex items-center justify-center gap-2 rounded-sm bg-accent px-5 py-4 font-bold uppercase tracking-[0.18em] text-black">
               <Phone size={18} />
               Call Now
             </a>
