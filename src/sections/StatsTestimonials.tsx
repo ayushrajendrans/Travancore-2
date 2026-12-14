@@ -38,7 +38,7 @@ export function StatsTestimonials() {
   return (
     <section id="testimonials" className="surface-glass">
       <div className="border-y border-accent/20 bg-ink/80 px-4 py-16 backdrop-blur-sm sm:px-6 lg:px-8">
-        <div className="mx-auto grid max-w-7xl gap-px overflow-hidden border border-accent/25 bg-accent/25 md:grid-cols-3">
+        <div className="mx-auto grid max-w-7xl gap-4 md:grid-cols-3">
           {stats.map((stat) => (
             <div key={stat.label} className="premium-panel p-8 text-center">
               <p className="font-display text-6xl text-accent">

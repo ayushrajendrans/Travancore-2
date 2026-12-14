@@ -3,7 +3,7 @@ import { architecturalImages, values, whatsappUrl } from "../data/site";
 
 export function Hero() {
   return (
-    <section id="home" className="relative min-h-screen overflow-hidden bg-ink pt-28">
+    <section id="home" className="relative min-h-screen overflow-hidden bg-ink pt-28 xl:pt-32">
       <div className="absolute inset-0">
         <img src={architecturalImages.hero} alt="Luxury contemporary home with large glass doors and windows" className="h-full w-full object-cover opacity-70" />
         <div className="absolute inset-0 bg-gradient-to-r from-ink via-ink/[0.76] to-ink/25" />
@@ -23,7 +23,7 @@ export function Hero() {
             <a href="#products" className="inline-flex items-center justify-center rounded-sm bg-accent px-7 py-4 text-sm font-extrabold uppercase tracking-[0.18em] text-ink transition hover:bg-accent-light">
               Explore Solutions
             </a>
-            <a href={whatsappUrl} className="inline-flex items-center justify-center gap-2 rounded-sm border border-bone/25 px-7 py-4 text-sm font-extrabold uppercase tracking-[0.18em] text-bone transition hover:border-accent hover:text-accent">
+            <a href={whatsappUrl} className="inline-flex items-center justify-center gap-2 glass-bar px-7 py-4 text-sm font-extrabold uppercase tracking-[0.18em] text-bone transition hover:border-accent hover:text-accent">
               <MessageCircle size={18} />
               Get a Quote
             </a>
@@ -36,9 +36,9 @@ export function Hero() {
           Scroll
         </a>
       </div>
-      <div className="relative mx-auto -mt-20 grid w-[calc(100%-2rem)] max-w-7xl gap-px overflow-hidden rounded-sm border border-accent/25 bg-accent/25 sm:grid-cols-2 lg:grid-cols-4">
+      <div className="relative mx-auto -mt-20 grid w-[calc(100%-2rem)] max-w-7xl gap-3 sm:grid-cols-2 lg:grid-cols-4">
         {values.map(({ title, copy, icon: Icon }) => (
-          <div key={title} className="bg-ink/90 p-6 backdrop-blur">
+          <div key={title} className="premium-panel p-6">
             <Icon className="mb-5 text-accent" size={28} />
             <h2 className="text-lg font-bold text-bone">{title}</h2>
             <p className="mt-2 text-sm leading-6 text-mist">{copy}</p>

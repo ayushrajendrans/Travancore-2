@@ -19,11 +19,11 @@ export function Projects() {
             <button
               key={project.title}
               onClick={() => setActive(project)}
-              className={`group relative overflow-hidden border border-accent/20 text-left ${index === 0 || index === 3 ? "md:row-span-2" : ""}`}
+              className={`group relative overflow-hidden rounded-2xl border border-accent/20 text-left ${index === 0 || index === 3 ? "md:row-span-2" : ""}`}
             >
               <img src={project.image} alt={project.title} className="h-full w-full object-cover transition duration-700 group-hover:scale-105" />
-              <div className="absolute inset-0 bg-gradient-to-t from-black via-black/25 to-transparent opacity-85" />
-              <div className="absolute inset-x-0 bottom-0 p-6">
+              <div className="absolute inset-0 bg-gradient-to-t from-ink/70 to-transparent" />
+              <div className="glass-bar absolute inset-x-3 bottom-3 p-4 sm:p-5">
                 <p className="text-sm font-bold uppercase tracking-[0.22em] text-accent">{project.category}</p>
                 <h3 className="mt-2 font-display text-3xl text-bone">{project.title}</h3>
               </div>

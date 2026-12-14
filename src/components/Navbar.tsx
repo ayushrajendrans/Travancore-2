@@ -18,28 +18,28 @@ export function Navbar() {
 
   return (
     <header
-      className={`fixed inset-x-0 top-0 z-50 transition-all duration-300 ${
-        scrolled ? "border-b border-accent/20 bg-ink/[0.88] py-3 shadow-premium backdrop-blur-xl" : "py-5"
+      className={`fixed inset-x-0 top-0 z-50 px-3 transition-all duration-300 sm:px-6 ${
+        scrolled ? "py-2" : "py-4"
       }`}
     >
-      <div className="mx-auto flex w-full max-w-7xl items-center justify-between px-4 sm:px-6 lg:px-8">
-        <Logo />
-        <nav className="hidden items-center gap-7 lg:flex" aria-label="Primary navigation">
+      <div className="glass-bar mx-auto flex w-full max-w-7xl items-center justify-between px-3 py-1 sm:px-5 lg:px-6">
+        <Logo large />
+        <nav className="hidden items-center gap-3 min-[1152px]:flex xl:gap-6" aria-label="Primary navigation">
           {navItems.map(([label, id]) => (
-            <a key={id} href={`#${id}`} className="text-sm font-semibold uppercase tracking-[0.16em] text-bone/80 transition hover:text-accent">
+            <a key={id} href={`#${id}`} className="text-sm font-semibold uppercase tracking-[0.1em] text-bone/80 transition hover:text-accent xl:tracking-[0.16em]">
               {label}
             </a>
           ))}
         </nav>
         <a
           href={`tel:${contact.phone}`}
-          className="hidden items-center gap-2 rounded-sm border border-accent/60 px-5 py-3 text-sm font-bold uppercase tracking-[0.18em] text-accent transition hover:bg-accent hover:text-black lg:flex"
+          className="hidden shrink-0 items-center gap-2 rounded-lg border border-accent/60 px-4 py-3 text-sm font-bold uppercase tracking-[0.18em] text-accent transition hover:bg-accent hover:text-black min-[1152px]:flex"
         >
           <Phone size={16} />
           Call Now
         </a>
         <button
-          className="grid h-11 w-11 place-items-center rounded-sm border border-bone/20 text-bone lg:hidden"
+          className="grid h-11 w-11 shrink-0 place-items-center rounded-sm border border-bone/20 text-bone min-[1152px]:hidden"
           aria-label="Open menu"
           onClick={() => setIsOpen(true)}
         >
@@ -47,10 +47,10 @@ export function Navbar() {
         </button>
       </div>
       {isOpen && (
-        <div className="fixed inset-0 z-50 bg-ink/95 backdrop-blur-xl lg:hidden">
+        <div className="fixed inset-0 z-50 bg-ink/95 backdrop-blur-xl min-[1152px]:hidden">
           <div className="flex items-center justify-between border-b border-accent/20 p-4">
-            <Logo />
-            <button className="grid h-11 w-11 place-items-center rounded-sm border border-bone/20 text-bone" aria-label="Close menu" onClick={close}>
+            <Logo large />
+            <button className="grid h-11 w-11 shrink-0 place-items-center rounded-sm border border-bone/20 text-bone" aria-label="Close menu" onClick={close}>
               <X />
             </button>
           </div>

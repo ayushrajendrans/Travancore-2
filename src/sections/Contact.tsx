@@ -95,11 +95,11 @@ export function Contact() {
           <form onSubmit={onSubmit} className="premium-panel border border-accent/25 p-6 sm:p-8">
             <input name="_honey" type="text" className="hidden" tabIndex={-1} autoComplete="off" aria-hidden="true" />
             <div className="grid gap-5 sm:grid-cols-2">
-              <label className="text-sm font-bold text-bone">Name<input name="name" required className="mt-2 w-full border border-bone/15 bg-ink px-4 py-3 text-bone outline-none focus:border-accent" /></label>
-              <label className="text-sm font-bold text-bone">Phone<input name="phone" required type="tel" className="mt-2 w-full border border-bone/15 bg-ink px-4 py-3 text-bone outline-none focus:border-accent" /></label>
-              <label className="text-sm font-bold text-bone">Email<input name="email" type="email" className="mt-2 w-full border border-bone/15 bg-ink px-4 py-3 text-bone outline-none focus:border-accent" /></label>
+              <label className="text-sm font-bold text-bone">Name<input name="name" required className="mt-2 w-full rounded-lg border border-bone/20 bg-ink/80 px-4 py-3 text-bone outline-none focus:border-accent" /></label>
+              <label className="text-sm font-bold text-bone">Phone<input name="phone" required type="tel" className="mt-2 w-full rounded-lg border border-bone/20 bg-ink/80 px-4 py-3 text-bone outline-none focus:border-accent" /></label>
+              <label className="text-sm font-bold text-bone">Email<input name="email" type="email" className="mt-2 w-full rounded-lg border border-bone/20 bg-ink/80 px-4 py-3 text-bone outline-none focus:border-accent" /></label>
               <label className="text-sm font-bold text-bone">Project Type
-                <select name="projectType" required className="mt-2 w-full border border-bone/15 bg-ink px-4 py-3 text-bone outline-none focus:border-accent">
+                <select name="projectType" required className="mt-2 w-full rounded-lg border border-bone/20 bg-ink/80 px-4 py-3 text-bone outline-none focus:border-accent">
                   <option value="">Select a solution</option>
                   <option>uPVC Windows & Doors</option>
                   <option>Glass Facade</option>
@@ -110,7 +110,7 @@ export function Contact() {
                   <option>Other</option>
                 </select>
               </label>
-              <label className="text-sm font-bold text-bone sm:col-span-2">Location<input name="location" className="mt-2 w-full border border-bone/15 bg-ink px-4 py-3 text-bone outline-none focus:border-accent" /></label>
+              <label className="text-sm font-bold text-bone sm:col-span-2">Location<input name="location" className="mt-2 w-full rounded-lg border border-bone/20 bg-ink/80 px-4 py-3 text-bone outline-none focus:border-accent" /></label>
               <label className="text-sm font-bold text-bone sm:col-span-2">Message<textarea name="message" rows={5} className="mt-2 w-full resize-none border border-bone/15 bg-ink px-4 py-3 text-bone outline-none focus:border-accent" /></label>
             </div>
             <button disabled={isSubmitting} className="mt-6 w-full rounded-sm bg-accent px-6 py-4 text-sm font-extrabold uppercase tracking-[0.18em] text-black transition hover:bg-accent-light disabled:cursor-not-allowed disabled:opacity-60">

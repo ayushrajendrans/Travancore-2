@@ -11,7 +11,7 @@ export function WhyUs() {
             title="Built for comfort. Designed for performance."
             copy="Modern architectural systems should make everyday spaces quieter, easier to maintain and more visually refined."
           />
-          <div className="grid gap-px overflow-hidden border border-accent/25 bg-accent/25 sm:grid-cols-2">
+          <div className="grid gap-4 sm:grid-cols-2">
             {performanceBenefits.map(({ title, copy, icon: Icon }, index) => (
               <div key={title} className="premium-panel p-6">
                 <div className="flex items-center gap-4">

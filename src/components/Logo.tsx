@@ -1,5 +1,7 @@
-export function Logo({ compact = false }: { compact?: boolean }) {
-  const size = compact ? "h-11 w-36" : "h-[58px] w-[196px] sm:h-16 sm:w-[216px]";
+export function Logo({ large = false }: { large?: boolean }) {
+  const size = large
+    ? "h-[72px] w-[218px] sm:h-20 sm:w-[240px] xl:h-[88px] xl:w-[264px]"
+    : "h-[58px] w-[196px] sm:h-16 sm:w-[216px]";
   const src = `${import.meta.env.BASE_URL}travancore-logo.png`;
 
   return (

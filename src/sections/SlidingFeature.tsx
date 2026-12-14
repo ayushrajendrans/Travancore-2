@@ -4,8 +4,8 @@ export function SlidingFeature() {
   return (
     <section className="surface-glass px-4 py-24 sm:px-6 lg:px-8 lg:py-32">
       <div className="mx-auto grid max-w-7xl items-center gap-10 lg:grid-cols-[1.3fr_0.7fr]">
-        <div className="overflow-hidden border border-accent/25">
-          <img src={architecturalImages.sliding} alt="Ultra-slim aluminium sliding glass system opening to a modern exterior" className="aspect-[1.35] w-full object-cover" />
+        <div className="premium-panel overflow-hidden p-2">
+          <img src={architecturalImages.sliding} alt="Ultra-slim aluminium sliding glass system opening to a modern exterior" className="aspect-[1.35] w-full rounded-xl object-cover" />
         </div>
         <div>
           <p className="text-sm font-bold uppercase tracking-[0.34em] text-accent">Ultra-Slim Aluminium Sliding Systems</p>
