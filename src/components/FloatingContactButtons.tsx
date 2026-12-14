@@ -8,7 +8,7 @@ export function FloatingContactButtons() {
         <a className="grid h-13 w-13 place-items-center rounded-full border border-accent/50 bg-accent text-black shadow-accent transition hover:-translate-y-1" href={whatsappUrl} aria-label="Chat on WhatsApp">
           <MessageCircle />
         </a>
-        <a className="grid h-13 w-13 place-items-center rounded-full border border-bone/20 bg-black/70 text-bone backdrop-blur transition hover:-translate-y-1 hover:border-accent hover:text-accent" href={`tel:${contact.phone}`} aria-label={`Call ${contact.company}`}>
+        <a className="grid h-13 w-13 place-items-center rounded-full border border-bone/20 bg-ink/90 text-bone backdrop-blur transition hover:-translate-y-1 hover:border-accent hover:text-accent" href={`tel:${contact.phone}`} aria-label={`Call ${contact.company}`}>
           <Phone />
         </a>
       </div>

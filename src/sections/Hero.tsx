@@ -6,7 +6,7 @@ export function Hero() {
     <section id="home" className="relative min-h-screen overflow-hidden bg-ink pt-28">
       <div className="absolute inset-0">
         <img src={architecturalImages.hero} alt="Luxury contemporary home with large glass doors and windows" className="h-full w-full object-cover opacity-70" />
-        <div className="absolute inset-0 bg-gradient-to-r from-black via-black/72 to-black/20" />
+        <div className="absolute inset-0 bg-gradient-to-r from-ink via-ink/[0.76] to-ink/25" />
         <div className="absolute inset-0 bg-gradient-to-t from-ink via-transparent to-ink/30" />
       </div>
       <div className="relative mx-auto flex min-h-[calc(100vh-7rem)] w-full max-w-7xl items-center px-4 pb-24 sm:px-6 lg:px-8">
@@ -20,7 +20,7 @@ export function Hero() {
             Engineered for Perfection. Crafted for Modern Architecture.
           </p>
           <div className="mt-9 flex flex-col gap-4 sm:flex-row">
-            <a href="#products" className="inline-flex items-center justify-center rounded-sm bg-accent px-7 py-4 text-sm font-extrabold uppercase tracking-[0.18em] text-black transition hover:bg-accent-light">
+            <a href="#products" className="inline-flex items-center justify-center rounded-sm bg-accent px-7 py-4 text-sm font-extrabold uppercase tracking-[0.18em] text-ink transition hover:bg-accent-light">
               Explore Solutions
             </a>
             <a href={whatsappUrl} className="inline-flex items-center justify-center gap-2 rounded-sm border border-bone/25 px-7 py-4 text-sm font-extrabold uppercase tracking-[0.18em] text-bone transition hover:border-accent hover:text-accent">

@@ -9,7 +9,7 @@ export function About() {
       <div className="mx-auto grid max-w-7xl items-center gap-12 lg:grid-cols-[0.95fr_1.05fr]">
         <div className="relative">
           <img src={architecturalImages.about} alt="White uPVC casement window with visible frame, glazing and hardware" className="aspect-[4/5] w-full object-cover" />
-          <div className="absolute -bottom-6 -right-3 border border-accent/40 bg-black/[0.82] p-6 shadow-premium backdrop-blur sm:-right-6">
+          <div className="absolute -bottom-6 -right-3 border border-accent/40 bg-ink/[0.88] p-6 shadow-premium backdrop-blur sm:-right-6">
             <p className="font-display text-5xl text-accent">10+</p>
             <p className="text-sm uppercase tracking-[0.22em] text-bone/80">Years Experience</p>
           </div>

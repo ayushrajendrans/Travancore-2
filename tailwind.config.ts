@@ -13,7 +13,7 @@ export default {
         charcoal: "var(--surface)",
         graphite: "var(--surface-light)",
         accent: "rgb(var(--accent-rgb) / <alpha-value>)",
-        "accent-light": "#ffab72",
+        "accent-light": "#b1e4ff",
         bone: "rgb(var(--text-rgb) / <alpha-value>)",
         mist: "var(--text-muted)",
       },

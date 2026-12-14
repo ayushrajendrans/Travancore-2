@@ -5,12 +5,12 @@
 @tailwind utilities;
 
 :root {
-  --background-rgb: 16 11 9;
-  --surface: #201410;
-  --surface-light: #302018;
-  --accent-rgb: 255 130 58;
-  --text-rgb: 255 244 232;
-  --text-muted: #cbb9ad;
+  --background-rgb: 8 17 31;
+  --surface: #101f33;
+  --surface-light: #1b2c44;
+  --accent-rgb: 114 201 255;
+  --text-rgb: 242 247 255;
+  --text-muted: #aec1d6;
   color-scheme: dark;
   font-family: "Manrope", system-ui, sans-serif;
   background: rgb(var(--background-rgb));
@@ -39,7 +39,7 @@ body {
 }
 
 .surface-grid {
-  background-color: #19110e;
+  background-color: #0d192a;
   background-image:
     linear-gradient(rgba(255, 255, 255, 0.025) 1px, transparent 1px),
     linear-gradient(90deg, rgba(255, 255, 255, 0.025) 1px, transparent 1px),
@@ -64,7 +64,7 @@ body {
 }
 
 .surface-strata {
-  background-color: #1c120f;
+  background-color: #111e31;
   background-image:
     repeating-linear-gradient(118deg, transparent 0 88px, rgba(255, 255, 255, 0.018) 89px 90px),
     linear-gradient(165deg, rgb(var(--accent-rgb) / 0.07), transparent 24%, transparent 72%, rgb(var(--accent-rgb) / 0.08));
@@ -80,13 +80,13 @@ body {
 }
 
 .surface-glass {
-  background-color: #15110f;
+  background-color: #0c1727;
   background-image: linear-gradient(135deg, rgb(var(--accent-rgb) / 0.1), transparent 42%, rgb(var(--accent-rgb) / 0.055));
 }
 
 .surface-glass::before {
   background-image:
-    repeating-linear-gradient(90deg, transparent 0 118px, rgba(182, 203, 214, 0.07) 119px 120px),
+    repeating-linear-gradient(90deg, transparent 0 118px, rgb(var(--accent-rgb) / 0.075) 119px 120px),
     linear-gradient(105deg, transparent 35%, rgba(255, 255, 255, 0.045) 46%, transparent 57%);
   background-size: 240px 100%, 220% 100%;
   animation: glass-shift 22s linear infinite;
@@ -124,6 +124,12 @@ input,
 select,
 textarea {
   font: inherit;
+}
+
+a:focus-visible,
+button:focus-visible {
+  outline: 2px solid rgb(var(--accent-rgb));
+  outline-offset: 4px;
 }
 
 ::selection {

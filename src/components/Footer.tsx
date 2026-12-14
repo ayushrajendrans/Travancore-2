@@ -12,7 +12,7 @@ export function Footer() {
   }, []);
 
   return (
-    <footer className="bg-black">
+    <footer className="bg-ink">
       <section id="location" ref={location} aria-labelledby="location-heading" className="surface-strata scroll-mt-24 border-y border-accent/20 px-4 py-16 sm:px-6 lg:px-8">
         <div className="mx-auto grid max-w-7xl gap-8 lg:grid-cols-2">
           <div>
