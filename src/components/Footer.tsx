@@ -20,7 +20,7 @@ export function Footer() {
             <h2 id="location-heading" className="mt-3 font-display text-4xl text-bone">{contact.locationName}</h2>
             <p className="mt-4 leading-8 text-mist">{contact.addressLines.join(", ")}</p>
             <p className="mt-3 text-mist">GSTIN: {contact.gstin}</p>
-            <a href={`mailto:${contact.email}`} className="mt-3 block w-fit text-mist hover:text-accent">Email our team</a>
+            <a href={`mailto:${contact.email}`} className="mt-3 block w-fit text-mist hover:text-accent">{contact.email}</a>
             <a
               href={contact.mapShareUrl}
               target="_blank"
